@@ -1,0 +1,11 @@
+{
+  "records": 244,
+  "words": 1000000,
+  "passages": 6150,
+  "build_seconds": 1700.8,
+  "used_by": [
+    "sparse",
+    "dense",
+    "hybrid"
+  ]
+}

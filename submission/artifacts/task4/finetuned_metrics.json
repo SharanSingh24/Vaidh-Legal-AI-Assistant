@@ -1,0 +1,77 @@
+{
+  "macro_f1": 0.8179,
+  "per_class": {
+    "FACT": {
+      "precision": 0.706,
+      "recall": 0.585,
+      "f1": 0.64,
+      "count": 41
+    },
+    "LEGAL_REFERENCE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "count": 16
+    },
+    "LEGAL_INTERPRETATION": {
+      "precision": 0.929,
+      "recall": 1.0,
+      "f1": 0.963,
+      "count": 13
+    },
+    "DOCUMENT_STATUS": {
+      "precision": 0.6,
+      "recall": 0.375,
+      "f1": 0.462,
+      "count": 16
+    },
+    "ACTION_ITEM": {
+      "precision": 0.909,
+      "recall": 0.862,
+      "f1": 0.885,
+      "count": 58
+    },
+    "DECISION": {
+      "precision": 0.76,
+      "recall": 0.514,
+      "f1": 0.613,
+      "count": 37
+    },
+    "RECOMMENDATION": {
+      "precision": 0.854,
+      "recall": 0.911,
+      "f1": 0.882,
+      "count": 45
+    },
+    "OPEN_QUESTION": {
+      "precision": 0.917,
+      "recall": 0.917,
+      "f1": 0.917,
+      "count": 24
+    },
+    "RISK": {
+      "precision": 0.824,
+      "recall": 1.0,
+      "f1": 0.903,
+      "count": 14
+    },
+    "SCHEDULED_EVENT": {
+      "precision": 0.938,
+      "recall": 0.938,
+      "f1": 0.938,
+      "count": 16
+    },
+    "DEADLINE": {
+      "precision": 0.885,
+      "recall": 1.0,
+      "f1": 0.939,
+      "count": 23
+    },
+    "OTHER": {
+      "precision": 0.558,
+      "recall": 0.853,
+      "f1": 0.674,
+      "count": 34
+    }
+  }
+}

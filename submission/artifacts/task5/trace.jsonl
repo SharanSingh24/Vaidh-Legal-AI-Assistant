@@ -1,0 +1,13 @@
+{"time": "02:54:16", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:18", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:20", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:22", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:26", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:28", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:30", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:32", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:35", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:37", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:40", "matter": "matter-a", "status": "ok", "error": null}
+{"time": "02:54:40", "matter": "matter-a", "status": "degraded", "error": "RuntimeError: simulated: preferred model unavailable"}
+{"time": "02:54:43", "matter": "matter-b", "status": "ok", "error": null}

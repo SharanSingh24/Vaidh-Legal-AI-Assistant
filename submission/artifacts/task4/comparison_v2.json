@@ -1,0 +1,82 @@
+[
+  {
+    "topic": "Invoice amount",
+    "petition_says": {
+      "text": "Invoice INV-2026-017 is for INR 480,000.",
+      "values": [
+        "INR 480,000"
+      ],
+      "source": "matter-a-petition v1 p1"
+    },
+    "reply_says": {
+      "text": "Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000.",
+      "values": [
+        "INR 480,000"
+      ],
+      "source": "matter-a-response v2 p1"
+    },
+    "status": "agree"
+  },
+  {
+    "topic": "Amount paid",
+    "petition_says": {
+      "text": "The petitioner says it has received only INR 80,000.",
+      "values": [
+        "INR 80,000"
+      ],
+      "source": "matter-a-petition v1 p1"
+    },
+    "reply_says": {
+      "text": "It states that INR 480,000 was paid on 30 March 2026.",
+      "values": [
+        "INR 480,000"
+      ],
+      "source": "matter-a-response v2 p1"
+    },
+    "status": "conflict"
+  },
+  {
+    "topic": "Payment date",
+    "petition_says": {
+      "text": "The petition does not state the date of the INR 80,000 receipt.",
+      "values": [],
+      "source": "matter-a-petition v1 p1"
+    },
+    "reply_says": {
+      "text": "It states that INR 480,000 was paid on 30 March 2026.",
+      "values": [
+        "30 March 2026"
+      ],
+      "source": "matter-a-response v2 p1"
+    },
+    "status": "missing on one side"
+  },
+  {
+    "topic": "No-dues certificate",
+    "petition_says": {
+      "text": "The petitioner says a no-dues certificate signed on 29 March 2026 was demanded before release of the remaining payment.",
+      "values": [],
+      "source": "matter-a-petition v1 p1"
+    },
+    "reply_says": {
+      "text": "The respondent says the no-dues certificate dated 29 March 2026 was signed voluntarily and ended the payment dispute.",
+      "values": [],
+      "source": "matter-a-response v2 p1"
+    },
+    "status": "conflict"
+  },
+  {
+    "topic": "Court finding",
+    "petition_says": {
+      "text": "These are the petitioner's assertions; no court finding is recorded here.",
+      "values": [],
+      "source": "matter-a-petition v1 p1"
+    },
+    "reply_says": {
+      "text": "This response contains no bank statement and records no court finding resolving the conflicting accounts.",
+      "values": [],
+      "source": "matter-a-response v2 p1"
+    },
+    "status": "no finding recorded"
+  }
+]

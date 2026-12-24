@@ -1,0 +1,218 @@
+{
+  "records": [
+    {
+      "id": "sc-efbf193a24e75f12",
+      "title": "R.L. Kalathia & Co vs State Of Gujarat"
+    },
+    {
+      "id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32"
+    },
+    {
+      "id": "sc-d49d61fc4803b680",
+      "title": "Chairman & M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders & ..."
+    },
+    {
+      "id": "sc-abaf0e20b5b849c1",
+      "title": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd."
+    },
+    {
+      "id": "sc-ab2a746e4d3deaf9",
+      "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd"
+    },
+    {
+      "id": "sc-2438a5933b0f5db1",
+      "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd"
+    },
+    {
+      "id": "sc-4c4284c9c3e39208",
+      "title": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority"
+    },
+    {
+      "id": "statute-limitation-extract",
+      "title": "Limitation Act, 1963 - supplied page 10"
+    },
+    {
+      "id": "statute-arbitration-extract",
+      "title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10"
+    },
+    {
+      "id": "sc-71a194b827fe7b96",
+      "title": "Bombay Stock Exchange vs Jaya I. Shah & Another"
+    },
+    {
+      "id": "sc-f779aac6b4d00d4a",
+      "title": "Khardah Company Ltd vs Raymon & Co. (India) Private, Ltd"
+    },
+    {
+      "id": "sc-649bcb272dd36a69",
+      "title": "Indian Thermal Power Ltd. Etc. Etc vs State Of M.P. And Ors"
+    }
+  ],
+  "links": [
+    {
+      "from": "sc-d49d61fc4803b680",
+      "to": "Arbitration Act s.20",
+      "relation": "cites_section",
+      "support_document": "sc-d49d61fc4803b680",
+      "support": "date when the contract came to an end. In all other respects the reply notice earlier sent stands.\" The respondent herein filed an application under Section 20 of the Arbitration Act, 1940 before the Hon'ble Subordinate Judge's Court Mavelikkara and in terms of a judgment and order dated 30.6.1994 the said application was dismiss"
+    },
+    {
+      "from": "sc-abaf0e20b5b849c1",
+      "to": "Arbitration Act s.11",
+      "relation": "cites_section",
+      "support_document": "sc-abaf0e20b5b849c1",
+      "support": "Leave granted. 1. The present Appeals raise two important issues for our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 (“the 1996 Act”); and (ii) whether the Court may refuse to make the reference under Section 11 where the claims are ex facie time-barred? 2. ("
+    },
+    {
+      "from": "sc-abaf0e20b5b849c1",
+      "to": "Arbitration Act s.37",
+      "relation": "cites_section",
+      "support_document": "sc-abaf0e20b5b849c1",
+      "support": "Appellate Division in High Courts, and Commercial Courts at the district level. Section 13 of the Commercial Courts Act provides that an appeal under Section 37 of the Arbitration Act, 1996 shall be filed before the Commercial Appellate Court or Commercial Appellate Division, as the case may be within a period of 60 days’ from the"
+    },
+    {
+      "from": "sc-abaf0e20b5b849c1",
+      "to": "Arbitration Act s.43",
+      "relation": "cites_section",
+      "support_document": "sc-abaf0e20b5b849c1",
+      "support": "t specifying the period of limitation for filing an application under Section 11, one would have to take recourse to the Limitation Act, 1963, as per Section 43 of the Arbitration Act, which provides that the Limitation Act shall apply to arbitrations, as it applies to proceedings in Court. “43. – [Limitations 2 State of Bihar & Or"
+    },
+    {
+      "from": "sc-abaf0e20b5b849c1",
+      "to": "Limitation Act s.29",
+      "relation": "cites_section",
+      "support_document": "sc-abaf0e20b5b849c1",
+      "support": "ing an intent to exclude the application to any proceedings relating to arbitration in a court. The contention of the appellant ignores and overlooks Section 29(2) of the Limitation Act and Section 43(1) of the AC Act. Sub-section (1) of Section 43 of the Act provides that the Limitation Act shall apply to arbitrations as it applies"
+    },
+    {
+      "from": "sc-abaf0e20b5b849c1",
+      "to": "Limitation Act s.5",
+      "relation": "cites_section",
+      "support_document": "sc-abaf0e20b5b849c1",
+      "support": "hedule to the Limitation Act, 1963 would apply to the arbitration application filed under Section 11(6) of the Arbitration Act and if applies whether Section 5 of the Limitation Act, 1963 would be applicable to this arbitration application and if Section 5 applies to this arbitration application, whether the applicant has made ou"
+    },
+    {
+      "from": "sc-abaf0e20b5b849c1",
+      "to": "Arbitration Act s.20",
+      "relation": "cites_section",
+      "support_document": "sc-abaf0e20b5b849c1",
+      "support": "imitation Act, 1963 would also apply to the arbitration application filed under Section 11(6) of Arbitration Act 46. It is not in dispute that under Section 20 of the Arbitration Act, 1940, an application was required for taking the arbitration agreement on record and for appointment of an arbitrator in accordance with the arbitra"
+    },
+    {
+      "from": "sc-abaf0e20b5b849c1",
+      "to": "Arbitration Act s.8",
+      "relation": "cites_section",
+      "support_document": "sc-abaf0e20b5b849c1",
+      "support": "re exercising the default power for making the appointment of the arbitrator. The scope of power at the pre-reference stage would be as follows: “33. Section 8 of the Arbitration Act, 1940 enabled the court when approached in that behalf to supply an omission. Section 20 of that Act enabled the court to compel the parties to produ"
+    },
+    {
+      "from": "sc-abaf0e20b5b849c1",
+      "to": "Limitation Act s.9",
+      "relation": "cites_section",
+      "support_document": "sc-abaf0e20b5b849c1",
+      "support": "ejected by making deductions or otherwise. Sections 5 to 20 of the Limitation Act do not exclude the time taken on account of settlement discussions. Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it"
+    },
+    {
+      "from": "sc-abaf0e20b5b849c1",
+      "to": "Arbitration Act s.21",
+      "relation": "cites_section",
+      "support_document": "sc-abaf0e20b5b849c1",
+      "support": "C 582. Union of India & Ors. v. Har Dayal (2010) 1 SCC 394. CLP India Private Limited v. Gujarat Urja Vikas Nigam Limited & Anr. (2020) 5 SCC 185. 21 Section 21 of the Arbitration and Conciliation Act, 1996. application under this provision, which is in consonance with the object of expeditious disposal of arbitration proceedings; (ii) In rare and"
+    },
+    {
+      "from": "sc-abaf0e20b5b849c1",
+      "to": "sc-ab2a746e4d3deaf9",
+      "relation": "mentions_case_party",
+      "support_document": "sc-abaf0e20b5b849c1",
+      "support": "m, the existence of the condition for the exercise of his power and on the qualifications of the arbitrator or arbitrators.” 13 21. Subsequently, in National Insurance Co. Ltd. v. Boghara Polyfab Pvt. Ltd.,12 the Court classified the preliminary issues to be decided by the Chief Justice of India, / Chief Justice of a High C"
+    },
+    {
+      "from": "sc-ab2a746e4d3deaf9",
+      "to": "Arbitration Act s.20",
+      "relation": "cites_section",
+      "support_document": "sc-ab2a746e4d3deaf9",
+      "support": "lders, a dispute arose in regard to labour escalation charges. As the employer did not agree for escalation, the contractor made an application under section 20 of the Arbitration Act, 1940 for filing the agreement and for reference of the dispute to arbitration. Pending the said application, the contractor made a representation to"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Arbitration Act s.34",
+      "relation": "cites_section",
+      "support_document": "sc-2438a5933b0f5db1",
+      "support": "in point in controversy, namely - the ambit and scope of Court's jurisdiction in case where award passed by the Arbitral Tribunal is challenged under Section 34 of the Arbitration and Conciliation Act, 1996 (hereinafter referred to as \"the Act\") as the decision in this appeal would depend upon the said finding. In other words - whether the Court wo"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Contract Act s.74",
+      "relation": "cites_section",
+      "support_document": "sc-2438a5933b0f5db1",
+      "support": "est would be payable. As against this, learned senior counsel Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that thi"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Contract Act s.70",
+      "relation": "cites_section",
+      "support_document": "sc-2438a5933b0f5db1",
+      "support": "case and observed thus: - \"... It was held by this Court that forfeiture of earnest money under a contract for sale of property does not fall within Section 70 of the Contract Act, if the amount is reasonable, because the forfeiture of a reasonable sum paid as earnest money does not amount to the imposition of a penalty. But, \""
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Contract Act s.56",
+      "relation": "cites_section",
+      "support_document": "sc-2438a5933b0f5db1",
+      "support": "nce on any question of law then the award can be set aside if it demonstrated to be erroneous on the face of it. The Court, in that case, considering Section 56 of the Indian Contract Act held that the Indian Contract Act does not enable a party to a contract to ignore the express provisions thereof and to claim payment of consideratio"
+    },
+    {
+      "from": "sc-2438a5933b0f5db1",
+      "to": "Contract Act s.73",
+      "relation": "cites_section",
+      "support_document": "sc-2438a5933b0f5db1",
+      "support": "tion is unreasonable or is by way of penalty, party who has committed the breach is required to pay such compensation and that is what is provided in Section 73 of the Contract Act. (3) Section 74 is to be read along with Section 73 and, therefore, in every case of breach of contract, the person aggrieved by the breach is not r"
+    },
+    {
+      "from": "sc-4c4284c9c3e39208",
+      "to": "Arbitration Act s.20",
+      "relation": "cites_section",
+      "support_document": "sc-4c4284c9c3e39208",
+      "support": "se the security amount and refer the dispute to arbitration. On respondent's failure to do so, the appellant filed an application in the Court, under section 20 of the Arbitration Act, 1940 seeking a direction for filing the arbitration agreement in the court and referring the dispute to arbitration. A Single Judge of the High Cour"
+    }
+  ],
+  "results": [
+    {
+      "query_id": "Q04",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0
+    },
+    {
+      "query_id": "Q04",
+      "method": "hybrid+graph",
+      "recall@5": 1.0,
+      "mrr@5": 1.0
+    },
+    {
+      "query_id": "Q09",
+      "method": "hybrid",
+      "recall@5": 1.0,
+      "mrr@5": 1.0
+    },
+    {
+      "query_id": "Q09",
+      "method": "hybrid+graph",
+      "recall@5": 1.0,
+      "mrr@5": 1.0
+    },
+    {
+      "query_id": "Q10",
+      "method": "hybrid",
+      "recall@5": 0.5,
+      "mrr@5": 0.25
+    },
+    {
+      "query_id": "Q10",
+      "method": "hybrid+graph",
+      "recall@5": 0.0,
+      "mrr@5": 0.0
+    }
+  ]
+}

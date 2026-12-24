@@ -1,0 +1,75 @@
+{
+  "base": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "epochs": 4,
+  "batch": 8,
+  "seed": 42,
+  "pairs": 64,
+  "initial_validation": {
+    "loss": 0.4508,
+    "mrr": 1.0
+  },
+  "head_only": {
+    "lr": 0.001,
+    "freeze": true,
+    "best_val_loss": 0.2831,
+    "seconds": 32,
+    "log": [
+      {
+        "epoch": 1,
+        "train_loss": 1.0026,
+        "val_loss": 0.357,
+        "val_mrr": 1.0
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.7994,
+        "val_loss": 0.2884,
+        "val_mrr": 1.0
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.622,
+        "val_loss": 0.2831,
+        "val_mrr": 1.0
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.524,
+        "val_loss": 0.3554,
+        "val_mrr": 1.0
+      }
+    ]
+  },
+  "full_model": {
+    "lr": 2e-05,
+    "freeze": false,
+    "best_val_loss": 0.3034,
+    "seconds": 82,
+    "log": [
+      {
+        "epoch": 1,
+        "train_loss": 1.1289,
+        "val_loss": 0.3806,
+        "val_mrr": 1.0
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.8769,
+        "val_loss": 0.3404,
+        "val_mrr": 1.0
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.6488,
+        "val_loss": 0.3254,
+        "val_mrr": 1.0
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.4256,
+        "val_loss": 0.3034,
+        "val_mrr": 1.0
+      }
+    ]
+  }
+}

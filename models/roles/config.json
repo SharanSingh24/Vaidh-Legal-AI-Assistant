@@ -1,0 +1,53 @@
+{
+  "_name_or_path": "distilbert-base-uncased",
+  "activation": "gelu",
+  "architectures": [
+    "DistilBertForSequenceClassification"
+  ],
+  "attention_dropout": 0.1,
+  "dim": 768,
+  "dropout": 0.1,
+  "hidden_dim": 3072,
+  "id2label": {
+    "0": "FACT",
+    "1": "LEGAL_REFERENCE",
+    "2": "LEGAL_INTERPRETATION",
+    "3": "DOCUMENT_STATUS",
+    "4": "ACTION_ITEM",
+    "5": "DECISION",
+    "6": "RECOMMENDATION",
+    "7": "OPEN_QUESTION",
+    "8": "RISK",
+    "9": "SCHEDULED_EVENT",
+    "10": "DEADLINE",
+    "11": "OTHER"
+  },
+  "initializer_range": 0.02,
+  "label2id": {
+    "ACTION_ITEM": 4,
+    "DEADLINE": 10,
+    "DECISION": 5,
+    "DOCUMENT_STATUS": 3,
+    "FACT": 0,
+    "LEGAL_INTERPRETATION": 2,
+    "LEGAL_REFERENCE": 1,
+    "OPEN_QUESTION": 7,
+    "OTHER": 11,
+    "RECOMMENDATION": 6,
+    "RISK": 8,
+    "SCHEDULED_EVENT": 9
+  },
+  "max_position_embeddings": 512,
+  "model_type": "distilbert",
+  "n_heads": 12,
+  "n_layers": 6,
+  "pad_token_id": 0,
+  "problem_type": "single_label_classification",
+  "qa_dropout": 0.1,
+  "seq_classif_dropout": 0.2,
+  "sinusoidal_pos_embds": false,
+  "tie_weights_": true,
+  "torch_dtype": "float32",
+  "transformers_version": "4.44.2",
+  "vocab_size": 30522
+}

@@ -41,3 +41,43 @@ The main objective of **Vaidh** is to make legal research and document review mo
 ---
 
 **Note:** This project was developed as part of an applied AI assignment to explore the use of artificial intelligence and machine learning in legal research and document analysis.
+
+## Run locally
+
+Tested on macOS 13.7.8 x86_64 with 8 GB RAM and CPU-only inference. Create the environment and install dependencies:
+
+```sh
+conda create -n vaidh python=3.11 tesseract -y
+conda activate vaidh
+pip install -r requirements.txt
+```
+
+The repository includes the project data and trained weights. Tesseract language data is in `tessdata/`; models used by the underlying libraries may be downloaded from Hugging Face on first use.
+
+Start the app with:
+
+```sh
+streamlit run app.py
+```
+
+To reset the demo trace, stop the app, remove `artifacts/task5/trace.jsonl`, and restart it.
+
+## Reproduce and evaluate
+
+Run these commands from the repository root, in order:
+
+```sh
+python task1.py
+python search.py build
+python search.py eval
+python train_roles.py
+python train_reranker.py
+python matters.py
+python graph.py
+```
+
+Training can take several hours on CPU. Seeds are fixed, though small numerical differences are possible. `train_reranker.py` uses `artifacts/task3/pairs_checked.jsonl`.
+
+## AI assistance and labels
+
+Code was written with AI assistance (Claude). Reranker pairs were drafted with AI; 9 of 64 were manually checked and 55 were AI-labelled. `review_pairs.py` provides manual review, and `apply_labels.py` recreates the label file. See `REPORT.pdf` for results and limitations.

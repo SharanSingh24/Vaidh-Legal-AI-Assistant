@@ -1,0 +1,438 @@
+{
+  "summary": {
+    "sparse": {
+      "recall@5": 0.6,
+      "mrr@5": 0.6
+    },
+    "dense": {
+      "recall@5": 0.5,
+      "mrr@5": 0.383
+    },
+    "hybrid": {
+      "recall@5": 0.75,
+      "mrr@5": 0.517
+    }
+  },
+  "rows": [
+    {
+      "query_id": "Q01",
+      "method": "sparse",
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-796c056cd27c4167",
+        "sc-26aa2adfaf277f30",
+        "sc-2438a5933b0f5db1",
+        "sc-2438a5933b0f5db1",
+        "sc-796c056cd27c4167"
+      ]
+    },
+    {
+      "query_id": "Q01",
+      "method": "dense",
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-2438a5933b0f5db1",
+        "sc-26aa2adfaf277f30",
+        "sc-7e4e483983b04ca5",
+        "sc-796c056cd27c4167",
+        "sc-796c056cd27c4167"
+      ]
+    },
+    {
+      "query_id": "Q01",
+      "method": "hybrid",
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "recall@5": 1.0,
+      "mrr@5": 0.25,
+      "top_documents": [
+        "sc-26aa2adfaf277f30",
+        "sc-2438a5933b0f5db1",
+        "sc-796c056cd27c4167",
+        "sc-796c056cd27c4167",
+        "sc-7e4e483983b04ca5"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "method": "sparse",
+      "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-2438a5933b0f5db1",
+        "sc-26aa2adfaf277f30",
+        "sc-2438a5933b0f5db1",
+        "sc-2438a5933b0f5db1",
+        "sc-7e4e483983b04ca5"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "method": "dense",
+      "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "recall@5": 1.0,
+      "mrr@5": 0.3333333333333333,
+      "top_documents": [
+        "sc-26aa2adfaf277f30",
+        "sc-2438a5933b0f5db1",
+        "sc-7e4e483983b04ca5",
+        "sc-2438a5933b0f5db1",
+        "sc-2438a5933b0f5db1"
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "method": "hybrid",
+      "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "recall@5": 1.0,
+      "mrr@5": 0.3333333333333333,
+      "top_documents": [
+        "sc-26aa2adfaf277f30",
+        "sc-2438a5933b0f5db1",
+        "sc-7e4e483983b04ca5",
+        "sc-2438a5933b0f5db1",
+        "sc-7e4e483983b04ca5"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "method": "sparse",
+      "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-2438a5933b0f5db1",
+        "sc-2438a5933b0f5db1",
+        "sc-2438a5933b0f5db1",
+        "sc-26aa2adfaf277f30",
+        "sc-2438a5933b0f5db1"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "method": "dense",
+      "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-26aa2adfaf277f30",
+        "sc-7e4e483983b04ca5",
+        "sc-2438a5933b0f5db1",
+        "sc-2438a5933b0f5db1",
+        "sc-2438a5933b0f5db1"
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "method": "hybrid",
+      "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+      "recall@5": 1.0,
+      "mrr@5": 0.3333333333333333,
+      "top_documents": [
+        "sc-26aa2adfaf277f30",
+        "sc-2438a5933b0f5db1",
+        "sc-2438a5933b0f5db1",
+        "sc-2438a5933b0f5db1",
+        "sc-2438a5933b0f5db1"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "method": "sparse",
+      "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-efbf193a24e75f12",
+        "sc-ab2a746e4d3deaf9",
+        "sc-ab2a746e4d3deaf9",
+        "sc-efbf193a24e75f12",
+        "sc-ab2a746e4d3deaf9"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "method": "dense",
+      "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-efbf193a24e75f12",
+        "sc-efbf193a24e75f12",
+        "sc-efbf193a24e75f12",
+        "sc-efbf193a24e75f12",
+        "sc-efbf193a24e75f12"
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "method": "hybrid",
+      "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-efbf193a24e75f12",
+        "sc-efbf193a24e75f12",
+        "sc-ab2a746e4d3deaf9",
+        "sc-ab2a746e4d3deaf9",
+        "sc-efbf193a24e75f12"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "method": "sparse",
+      "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-4c4284c9c3e39208",
+        "sc-4c4284c9c3e39208",
+        "sc-4c4284c9c3e39208",
+        "sc-d49d61fc4803b680",
+        "sc-4c4284c9c3e39208"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "method": "dense",
+      "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-4c4284c9c3e39208",
+        "sc-4c4284c9c3e39208",
+        "sc-4c4284c9c3e39208",
+        "sc-d49d61fc4803b680",
+        "sc-d49d61fc4803b680"
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "method": "hybrid",
+      "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-4c4284c9c3e39208",
+        "sc-4c4284c9c3e39208",
+        "sc-4c4284c9c3e39208",
+        "sc-d49d61fc4803b680",
+        "sc-d49d61fc4803b680"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "method": "sparse",
+      "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "method": "dense",
+      "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1"
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "method": "hybrid",
+      "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1",
+        "sc-abaf0e20b5b849c1"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "method": "sparse",
+      "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-8fcec41b4f558d04",
+        "sc-8fcec41b4f558d04",
+        "sc-8fcec41b4f558d04",
+        "sc-8fcec41b4f558d04",
+        "sc-03d72be4fab2889e"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "method": "dense",
+      "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-8fcec41b4f558d04",
+        "sc-8fcec41b4f558d04",
+        "sc-8fcec41b4f558d04",
+        "sc-03d72be4fab2889e",
+        "sc-03d72be4fab2889e"
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "method": "hybrid",
+      "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "sc-8fcec41b4f558d04",
+        "sc-8fcec41b4f558d04",
+        "sc-8fcec41b4f558d04",
+        "sc-8fcec41b4f558d04",
+        "sc-03d72be4fab2889e"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "method": "sparse",
+      "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-cda23a965265eca6",
+        "sc-6bad088d09bc41c0",
+        "sc-cda23a965265eca6",
+        "sc-cda23a965265eca6",
+        "sc-f779aac6b4d00d4a"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "method": "dense",
+      "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-cda23a965265eca6",
+        "sc-cda23a965265eca6",
+        "sc-cda23a965265eca6",
+        "sc-cda23a965265eca6",
+        "sc-cda23a965265eca6"
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "method": "hybrid",
+      "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-cda23a965265eca6",
+        "sc-cda23a965265eca6",
+        "sc-cda23a965265eca6",
+        "sc-cda23a965265eca6",
+        "sc-cda23a965265eca6"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "method": "sparse",
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "statute-contract-extract",
+        "statute-contract-extract",
+        "statute-contract-extract",
+        "statute-contract-extract",
+        "statute-contract-extract"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "method": "dense",
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "recall@5": 1.0,
+      "mrr@5": 0.5,
+      "top_documents": [
+        "statute-contract-extract",
+        "statute-contract-extract",
+        "statute-contract-extract",
+        "statute-contract-extract",
+        "statute-contract-extract"
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "method": "hybrid",
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "top_documents": [
+        "statute-contract-extract",
+        "statute-contract-extract",
+        "statute-contract-extract",
+        "statute-contract-extract",
+        "statute-contract-extract"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "method": "sparse",
+      "question": "What does the law say on whether a disputed no-dues certificate prevents further payment claims or arbitration?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-ab2a746e4d3deaf9",
+        "sc-d49d61fc4803b680",
+        "sc-abaf0e20b5b849c1",
+        "sc-ab2a746e4d3deaf9",
+        "sc-ab2a746e4d3deaf9"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "method": "dense",
+      "question": "What does the law say on whether a disputed no-dues certificate prevents further payment claims or arbitration?",
+      "recall@5": 0.0,
+      "mrr@5": 0.0,
+      "top_documents": [
+        "sc-efbf193a24e75f12",
+        "sc-efbf193a24e75f12",
+        "sc-d49d61fc4803b680",
+        "sc-4c4284c9c3e39208",
+        "sc-efbf193a24e75f12"
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "method": "hybrid",
+      "question": "What does the law say on whether a disputed no-dues certificate prevents further payment claims or arbitration?",
+      "recall@5": 0.5,
+      "mrr@5": 0.25,
+      "top_documents": [
+        "sc-d49d61fc4803b680",
+        "sc-abaf0e20b5b849c1",
+        "sc-ab2a746e4d3deaf9",
+        "sc-efbf193a24e75f12",
+        "sc-ab2a746e4d3deaf9"
+      ]
+    }
+  ]
+}

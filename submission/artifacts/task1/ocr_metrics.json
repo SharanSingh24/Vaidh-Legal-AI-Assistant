@@ -1,0 +1,12 @@
+{
+  "controlled-ocr-en": {
+    "cer": 0.0,
+    "reference_chars": 318,
+    "normalisation": "NFC + collapsed whitespace"
+  },
+  "controlled-ocr-hi": {
+    "cer": 0.013,
+    "reference_chars": 307,
+    "normalisation": "NFC + collapsed whitespace"
+  }
+}

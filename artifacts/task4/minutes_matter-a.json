@@ -1,0 +1,261 @@
+{
+  "SCHEDULED_EVENT": [
+    {
+      "span_id": "S001",
+      "speaker": "Nisha",
+      "text": "This is a preparation meeting about Aster Components and invoice INV-2026-017."
+    }
+  ],
+  "OTHER": [
+    {
+      "span_id": "S002",
+      "speaker": "Nisha",
+      "text": "Our purpose is to organise the file, not decide which side is telling the truth."
+    },
+    {
+      "span_id": "S008",
+      "speaker": "Meera",
+      "text": "I do not want our meeting note to turn either assertion into a confirmed payment."
+    },
+    {
+      "span_id": "S013",
+      "speaker": "Nisha",
+      "text": "Agreed."
+    },
+    {
+      "span_id": "S022",
+      "speaker": "Arjun",
+      "text": "For this meeting, that means a document saying no further amount is owed."
+    },
+    {
+      "span_id": "S028",
+      "speaker": "Nisha",
+      "text": "Link the statements about law to the passages you actually used and mark any unanswered question."
+    },
+    {
+      "span_id": "S031",
+      "speaker": "Arjun",
+      "text": "I will distinguish what a court says from allegations or examples quoted inside a judgment."
+    },
+    {
+      "span_id": "S032",
+      "speaker": "Arjun",
+      "text": "The note will describe the stored sources and will not claim that we have checked every later legal development."
+    },
+    {
+      "span_id": "S034",
+      "speaker": "Nisha",
+      "text": "I am recording this as an action, but we have not assigned a person or agreed a deadline for it."
+    },
+    {
+      "span_id": "S037",
+      "speaker": "Meera",
+      "text": "That is a suggestion for discussion, not a commitment from me."
+    },
+    {
+      "span_id": "S042",
+      "speaker": "Nisha",
+      "text": "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter."
+    }
+  ],
+  "FACT": [
+    {
+      "span_id": "S003",
+      "speaker": "Nisha",
+      "text": "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid."
+    },
+    {
+      "span_id": "S004",
+      "speaker": "Nisha",
+      "text": "Neither document includes a court finding resolving that difference."
+    },
+    {
+      "span_id": "S011",
+      "speaker": "Arjun",
+      "text": "Those are different copies of one response, not two independent confirmations."
+    },
+    {
+      "span_id": "S016",
+      "speaker": "Nisha",
+      "text": "Selecting the correction does not prove that a bank transfer occurred on either date."
+    },
+    {
+      "span_id": "S021",
+      "speaker": "Arjun",
+      "text": "The petition also mentions a no-dues certificate."
+    },
+    {
+      "span_id": "S023",
+      "speaker": "Arjun",
+      "text": "The petition says it was signed under pressure, while the reply calls it voluntary."
+    }
+  ],
+  "DEADLINE": [
+    {
+      "span_id": "S005",
+      "speaker": "Meera",
+      "text": "The invoice total is INR 480,000."
+    },
+    {
+      "span_id": "S009",
+      "speaker": "Arjun",
+      "text": "The original reply puts the payment on 28 March 2026."
+    },
+    {
+      "span_id": "S010",
+      "speaker": "Arjun",
+      "text": "The corrected reply puts it on 30 March 2026."
+    },
+    {
+      "span_id": "S018",
+      "speaker": "Meera",
+      "text": "by 10 April 2026."
+    },
+    {
+      "span_id": "S027",
+      "speaker": "Nisha",
+      "text": "by 11 April 2026."
+    }
+  ],
+  "DOCUMENT_STATUS": [
+    {
+      "span_id": "S006",
+      "speaker": "Meera",
+      "text": "I can explain how the finance folder is organised, but I have not checked the bank records myself."
+    },
+    {
+      "span_id": "S038",
+      "speaker": "Meera",
+      "text": "We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time."
+    }
+  ],
+  "RECOMMENDATION": [
+    {
+      "span_id": "S007",
+      "speaker": "Meera",
+      "text": "Please keep the petition's account separate from the respondent's account."
+    },
+    {
+      "span_id": "S012",
+      "speaker": "Arjun",
+      "text": "I suggest keeping both files available so a person opening an older citation can still see the original wording."
+    },
+    {
+      "span_id": "S015",
+      "speaker": "Nisha",
+      "text": "We will clearly label the two dates as statements in the relevant copies."
+    },
+    {
+      "span_id": "S024",
+      "speaker": "Arjun",
+      "text": "We need research that addresses both possibilities, rather than searching only for material that favours the client."
+    },
+    {
+      "span_id": "S033",
+      "speaker": "Nisha",
+      "text": "We also need someone to ask for a readable copy of the signed no-dues certificate."
+    },
+    {
+      "span_id": "S036",
+      "speaker": "Meera",
+      "text": "Could we send a demand letter tomorrow?"
+    },
+    {
+      "span_id": "S039",
+      "speaker": "Meera",
+      "text": "I would prefer that the record shows this uncertainty clearly."
+    },
+    {
+      "span_id": "S045",
+      "speaker": "Arjun",
+      "text": "The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column."
+    }
+  ],
+  "ACTION_ITEM": [
+    {
+      "span_id": "S014",
+      "speaker": "Nisha",
+      "text": "Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.",
+      "owner": "unassigned",
+      "due": "not set"
+    },
+    {
+      "span_id": "S017",
+      "speaker": "Meera",
+      "text": "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha",
+      "owner": "Meera",
+      "due": "10 April 2026"
+    },
+    {
+      "span_id": "S019",
+      "speaker": "Meera",
+      "text": "If I cannot locate a payment reference, I will report that gap.",
+      "owner": "unassigned",
+      "due": "not set"
+    },
+    {
+      "span_id": "S020",
+      "speaker": "Meera",
+      "text": "I will not replace a missing bank record with the date stated in a reply.",
+      "owner": "Meera",
+      "due": "not set"
+    },
+    {
+      "span_id": "S026",
+      "speaker": "Nisha",
+      "text": "Arjun, please prepare the short note",
+      "owner": "Arjun",
+      "due": "11 April 2026"
+    },
+    {
+      "span_id": "S029",
+      "speaker": "Arjun",
+      "text": "I accept that action.",
+      "owner": "Arjun",
+      "due": "not set"
+    },
+    {
+      "span_id": "S030",
+      "speaker": "Arjun",
+      "text": "I will keep the note short and include the source passages, not just case names.",
+      "owner": "Arjun",
+      "due": "not set"
+    },
+    {
+      "span_id": "S043",
+      "speaker": "Arjun",
+      "text": "I will update the comparison table and list the remaining evidence gaps after the bank material arrives.",
+      "owner": "Arjun",
+      "due": "not set"
+    }
+  ],
+  "LEGAL_INTERPRETATION": [
+    {
+      "span_id": "S025",
+      "speaker": "Nisha",
+      "text": "Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions."
+    }
+  ],
+  "DECISION": [
+    {
+      "span_id": "S035",
+      "speaker": "Nisha",
+      "text": "Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it."
+    },
+    {
+      "span_id": "S040",
+      "speaker": "Nisha",
+      "text": "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one."
+    },
+    {
+      "span_id": "S041",
+      "speaker": "Nisha",
+      "text": "Decision: keep any draft for review until the evidence gaps have been considered."
+    },
+    {
+      "span_id": "S044",
+      "speaker": "Arjun",
+      "text": "We have not set a deadline for my table update."
+    }
+  ]
+}

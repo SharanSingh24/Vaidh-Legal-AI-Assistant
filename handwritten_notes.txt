@@ -1,0 +1,25 @@
+Use these facts. Write each answer BY HAND, in your own words, 2-4 lines.
+Check each fact against the named file before you write it.
+
+1. File: data/raw_pdfs/statute_contract_source_hi.pdf page 2. Text starts: (छ) वह करार जो विधित: प्रवर्तनीय न हो, शून्य कहलाता है; (ज) वह करार, जो विधित: प्रवर्तनीय हो, संविदा है; (A) वह करार, जो उसके पक्षकारों में से एक या अधिक के विक
+   Fix: native text was garbled, so task1.py main() sets method 'ocr' for it. Output: artifacts/task1/documents.json
+   Compare with the PDF page and quote ONE phrase from each.
+2. Duplicate: sha256 99f550c80981edcd... is identical for both Hindi files -> alias, function task1.register.
+   Old payment sentence still opens in matter-a-response v1 (claim C03, offsets 307-360).
+3. Q01 first document: {'sparse': 'sc-796c056cd27c4167', 'dense': 'sc-2438a5933b0f5db1', 'hybrid': 'sc-26aa2adfaf277f30'}. Records 244, words 1000000. File artifacts/task2/eval.json
+4. Path: sc-d49d61fc4803b680 --cites_section--> Arbitration Act s.20. Support: date when the contract came to an end. In all other respects the reply notice earlier sent stands." The respondent herein filed an application under Section 20 of the Arbitration Act, 1940 before the 
+   Averages off/on: {'hybrid': {'recall@5': 0.833, 'mrr@5': 0.75}, 'hybrid+graph': {'recall@5': 0.667, 'mrr@5': 0.667}}. File artifacts/task2/graph.json
+5. Row 4 of artifacts/task3/pairs_checked.jsonl, document sc-a2ed0c333c005b26 25033-26288,
+   question: When can earnest money be forfeited if the seller has suffered no loss  Say why it does not answer it (read the row).
+   Public cases are excluded by the split assert in train_reranker.main().
+6. head_only vs full_model (one change: encoder frozen or not). {'no_reranker': {'recall@5': 0.75, 'mrr@5': 0.517}, 'initial': {'recall@5': 0.7, 'mrr@5': 0.558}, 'head_only': {'recall@5': 0.7, 'mrr@5': 0.558}, 'full_model': {'recall@5': 0.7, 'mrr@5': 0.583}}
+   Rank example: Q01, document sc-796c056cd27c4167: {'head_only': 3, 'full_model': 2}. File artifacts/task3/eval.json
+7. 28 March claim: with v1 (C03) supported_as_party_assertion; with v2 (C04) unsupported_by_cited_text. matters.check_claim
+   Missing petition date: The petition does not state the date of the INR 80,000 receipt. -> status 'missing on one side' (comparison_v2.json)
+8. Macro-F1 0.0129 -> 0.8179. Actions: S014 owner=unassigned due=not set; S017 owner=Meera due=10 April 2026; S019 owner=unassigned due=not set; S020 owner=Meera due=not set; S026 owner=Arjun due=11 April 2026; S029 owner=Arjun due=not set; S030 owner=Arjun due=not set; S043 owner=Arjun due=not set
+   Context example: 'Agreed.' or 'by 10 April 2026.' only makes sense with the spans around it
+   (check its predicted role in artifacts/task4/finetuned_predictions.jsonl).
+9. Current reply date ['30 March 2026']; old citation v1 offsets 307-360 says 28 March 2026.
+   Switch to matter-b in the app and write the amounts and dates it shows. Code: matters.documents(matter).
+10. Cache: median 2.674 s -> 0.0013 s over 10 queries,
+    same stored results. Kept it; it only helps repeated questions. artifacts/task5/latency.json

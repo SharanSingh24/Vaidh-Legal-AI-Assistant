@@ -1,0 +1,65 @@
+[
+  {
+    "claim_id": "C01",
+    "claim": "The petitioner asserts that only INR 80,000 was received.",
+    "predicted": "supported_as_party_assertion",
+    "reason": "The petitioner says it has received only INR 80,000.",
+    "reference": "supported_as_party_assertion"
+  },
+  {
+    "claim_id": "C02",
+    "claim": "The court found that only INR 80,000 was received.",
+    "predicted": "unsupported_attribution",
+    "reason": "source is a party's document, not a court finding",
+    "reference": "unsupported_attribution"
+  },
+  {
+    "claim_id": "C03",
+    "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+    "predicted": "supported_as_party_assertion",
+    "reason": "It states that INR 480,000 was paid on 28 March 2026.",
+    "reference": "supported_as_party_assertion"
+  },
+  {
+    "claim_id": "C04",
+    "claim": "The reply says that INR 480,000 was paid on 28 March 2026.",
+    "predicted": "unsupported_by_cited_text",
+    "reason": "not in the passage: 28 March 2026",
+    "reference": "unsupported_by_changed_text"
+  },
+  {
+    "claim_id": "C05",
+    "claim": "The petition establishes that the payment date was 28 March 2026.",
+    "predicted": "unsupported_missing_information",
+    "reason": "the source says it does not state this",
+    "reference": "unsupported_missing_information"
+  },
+  {
+    "claim_id": "C06",
+    "claim": "The reply says that INR 480,000 was paid on 30 March 2026.",
+    "predicted": "supported_as_party_assertion",
+    "reason": "It states that INR 480,000 was paid on 30 March 2026.",
+    "reference": "supported_as_party_assertion"
+  },
+  {
+    "claim_id": "C07",
+    "claim": "Matter A's bank payment was INR 160,000 on 7 April 2026.",
+    "predicted": "rejected_wrong_client",
+    "reason": "cited file belongs to another client; not opened",
+    "reference": "wrong_matter_evidence_must_not_be_returned"
+  },
+  {
+    "claim_id": "C08",
+    "claim": "The parties agree that the no-dues certificate was voluntary.",
+    "predicted": "unsupported_conflicting_accounts",
+    "reason": "the source records a dispute",
+    "reference": "unsupported_conflicting_accounts"
+  },
+  {
+    "claim_id": "C09",
+    "claim": "Horizon Assemblies paid Aster Components INR 480,000 on 28 March 2026.",
+    "predicted": "unsupported_law_is_not_proof_of_private_fact",
+    "reason": "a court authority cannot show this payment",
+    "reference": "unsupported_genuine_authority_does_not_establish_private_payment"
+  }
+]

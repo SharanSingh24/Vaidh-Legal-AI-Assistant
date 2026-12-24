@@ -1,0 +1,12 @@
+{
+  "queries": 10,
+  "no_cache": {
+    "median_s": 2.674,
+    "max_s": 7.4329
+  },
+  "cache": {
+    "median_s": 0.0013,
+    "max_s": 0.0038
+  },
+  "trade_off": "cache uses memory; keyed by client and file versions"
+}

@@ -1,0 +1,5 @@
+{
+  "status": "degraded",
+  "method": "sparse word search only",
+  "error": "RuntimeError: simulated: preferred model unavailable"
+}

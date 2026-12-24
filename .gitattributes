@@ -1,0 +1,6 @@
+*.safetensors filter=lfs diff=lfs merge=lfs -text
+*.pdf binary
+*.npy binary
+*.pkl binary
+*.traineddata binary
+*.zip binary
